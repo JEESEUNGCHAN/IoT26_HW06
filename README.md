@@ -5,7 +5,8 @@ Additional images are available in images/orig.
 
 박시후
 
-[![hw06_1](images/hw06_1.png)](images/hw06_1.png) [![hw06_2](images/hw06_2.png)](images/hw06_2.png) [![hw06_3](images/hw06_3.png)](images/hw06_3.png) [![hw06_4](images/hw06_4.png)](images/hw06_4.png) [![hw06_5](images/hw06_5.png)](images/hw06_5.png)
+![hw06](images/hw06.png)
+![hw06_editor](images/hw06_editor.gif)
 
 수행 과정에서 달라진 점
 1. **CameraPi 노드 대신 exec 노드 사용** — Raspberry Pi 5 + 최신 Raspberry Pi OS(Bookworm) 호환성 문제
